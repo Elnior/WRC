@@ -1,0 +1,68 @@
+Hola, yo soy Elnior,
+Y quiero que tú me conozcas.
+Además tengo estos símbolos:
+À
+ Á
+ Â
+ Ã
+ Ä
+ Å
+ Æ (out)
+ Ç (out)
+ È
+ É
+ Ê
+ Ë
+ Ì
+ Í
+ Î
+ Ï
+ Ð (out)
+ Ñ
+ Ò
+ Ó
+ Ô
+ Õ
+ Ö
+ × (out)
+ Ø (out)
+ Ù
+ Ú
+ Û
+ Ü
+ Ý
+ -------------
+ Þ (out)
+ ß (out)
+ à
+ á
+ â
+ ã
+ ä
+ å
+ æ (out)
+ ç (out)
+ è
+ é
+ ê
+ ë
+ ì
+ í
+ î
+ ï
+ ð (out)
+ ñ
+ ò
+ ó
+ ô
+ õ
+ ö
+ ÷ (out)
+ ø (out)
+ ù
+ ú
+ û
+ ü
+ ý
+ þ (out)
+ ÿ
