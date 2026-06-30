@@ -1,3 +1,4 @@
+Hello!, I'm Elnior.
 Hola, yo soy Elnior,
 Y quiero que tú me conozcas.
 Además tengo estos símbolos:
@@ -65,4 +66,7 @@ Además tengo estos símbolos:
  ü
  ý
  þ (out)
+
+				þ
+
  ÿ
