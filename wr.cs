@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Text;
-using System.Reflection;
 
 namespace Thex7.Words
 {
@@ -252,7 +250,7 @@ namespace Thex7.Words
 			int mode;
 			fixed (byte* unit = rawContent)
 			{
-				total = newWordsCount = *unit + (*(unit + 1) << 8) + (*(unit + 2) << 16) + (*(unit + 1) << 24);
+				total = newWordsCount = *unit + (*(unit + 1) << 8) + (*(unit + 2) << 16) + (*(unit + 3) << 24);
 				writingBytesSpeed = wordsCountSpeed + (wordsCountSpeed << 2) + (wordsCountSpeed << 9);
 
 				while (readed > 0)
@@ -375,7 +373,10 @@ namespace Thex7.Words
 						// Add blocks of unique word
 						knowleges.Write(rawContent, maxRawSize + 4, cindex + 1);
 					else if (mode > 0)
+					{
 						knowleges.Write(rawContent, maxRawSize + 4, *adjustRes - maxRawSize - 4);
+						newWordsCount = mode;
+					}
 					else
 						newWordsCount = *(unit + maxRawSize + 4) + (*(unit + maxRawSize + 5) << 8) +
 						(*(unit + maxRawSize + 6) << 16) + (*(unit + maxRawSize + 7) << 24);
@@ -418,7 +419,6 @@ namespace Thex7.Words
 			// 	}
 			// 	Console.WriteLine("{0} - {1} = {2}", allBytes[myPosition + 1], second[myPosition + 1], allBytes[myPosition + 1] - second[myPosition + 1]);
 			// }
-			// ShowMember(typeof(TimeSpan));
 		}
 	}
 }
